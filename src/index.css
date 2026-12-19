@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-vinix-navy: #001a53;
+  --color-vinix-royal: #0a2e7a;
+  --color-vinix-blue: #002f87;
+  --color-vinix-gold: #fdc425;
+  --color-vinix-gold-bright: #ffdf42;
+  --color-vinix-surface: #f8f9ff;
+  --color-vinix-tint: #eff4ff;
+  --color-vinix-badge-blue: #e4ecff;
+  --color-vinix-border: #dde3f0;
+  --color-vinix-ink: #0f172a;
+  --color-vinix-body: #475569;
+  --color-vinix-muted: #64748b;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-vinix-ink);
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: #ffffff;
+    color: var(--color-vinix-ink);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
